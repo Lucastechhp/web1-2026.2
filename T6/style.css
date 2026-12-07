@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+}
+
+header {
+  background-color: #c0392b;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+form, #pedidos {
+  flex: 1;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+form label, form p {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form div label {
+  display: inline-block;
+  font-weight: normal;
+}
+
+#mensagens {
+  color: red;
+  border: 1px dashed red;
+  min-height: 30px;
+  margin: 10px 0;
+}
+
+.erro {
+  border: 2px solid red;
+  background-color: #ffe6e6;
+}
+
+.card-pedido {
+  border: 1px solid gray;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #f7f7f7;
+}
+
+.card-pedido.pronto {
+  background-color: #d4edda;
+}
+
+.subtotal {
+  font-weight: bold;
+}
